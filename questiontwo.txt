@@ -1,0 +1,2 @@
+'''2.We use git pull after we are done with the task to save the work.'''
+'''4. What changed from oir previous way of working is that now we use collaboration.'''
